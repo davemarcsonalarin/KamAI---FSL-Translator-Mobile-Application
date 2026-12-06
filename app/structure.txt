@@ -1,0 +1,1277 @@
+Folder PATH listing for volume Windows-SSD
+Volume serial number is 9241-5C83
+C:.
+|   .gitignore
+|   build.gradle.kts
+|   gradle.properties
+|   gradlew
+|   gradlew.bat
+|   local.properties
+|   settings.gradle.kts
+|   structure.txt
+|   
++---.gradle
+|   |   file-system.probe
+|   |   
+|   +---9.6.0
+|   |   |   gc.properties
+|   |   |   
+|   |   +---checksums
+|   |   |       checksums.lock
+|   |   |       md5-checksums.bin
+|   |   |       sha1-checksums.bin
+|   |   |       
+|   |   +---executionHistory
+|   |   |       executionHistory.bin
+|   |   |       executionHistory.lock
+|   |   |       
+|   |   +---expanded
+|   |   +---fileChanges
+|   |   |       last-build.bin
+|   |   |       
+|   |   +---fileHashes
+|   |   |       fileHashes.bin
+|   |   |       fileHashes.lock
+|   |   |       resourceHashesCache.bin
+|   |   |       
+|   |   +---kotlin-dsl-plugin-entries
+|   |   |       jar-entries.bin
+|   |   |       kotlin-dsl-plugin-entries.lock
+|   |   |       
+|   |   \---vcsMetadata
+|   +---buildOutputCleanup
+|   |       buildOutputCleanup.lock
+|   |       cache.properties
+|   |       outputFiles.bin
+|   |       
+|   +---configuration-cache
+|   |   |   configuration-cache.lock
+|   |   |   gc.properties
+|   |   |   
+|   |   +---09924d5f-3314-4aab-97f9-eaa9fea12a27
+|   |   +---18ef4935-f461-496b-aca7-69bdbf7c335a
+|   |   +---1998aad5-db1e-4c3e-83b9-48f2209a1cef
+|   |   +---1e140e95-d191-4358-bed9-d4c7324c4789
+|   |   +---2154a369-66d7-49ec-88da-23728548ff46
+|   |   +---2a7df504-47e7-4f00-be32-0d7ed3a42c38
+|   |   +---2ck0ivlr5u8ukxh7l4i0kpzpv
+|   |   |       candidates.bin
+|   |   |       
+|   |   +---33b2dda4-aed8-480c-9f16-51bfa77b6bb1
+|   |   +---3f286d1b-4bf7-430d-85f2-6aeaa332682e
+|   |   +---3z8pi3b0i081vbbub314tci1i
+|   |   |       candidates.bin
+|   |   |       
+|   |   +---41102cd7-dd66-4e80-bbe9-b0071ccc2568
+|   |   +---44db2f8f-7952-4ea9-8309-ffd882e33e97
+|   |   +---472435c8-b199-4a9c-bf30-32b96804bfc5
+|   |   +---4c306646-771e-404b-8df8-2d6eaba76716
+|   |   |       .globals.work.bin
+|   |   |       .strings.work.bin
+|   |   |       buildfingerprint.bin
+|   |   |       classloaderscopes.bin
+|   |   |       entry.bin
+|   |   |       projectfingerprint.bin
+|   |   |       work.bin
+|   |   |       _app.work.bin
+|   |   |       
+|   |   +---68c2c392-f155-4a18-b5e9-a7a0b414c51e
+|   |   +---69c56654-21bb-4ddb-9b51-ea6178c15df9
+|   |   |       classloaderscopes3594022074142306351.tmp
+|   |   |       
+|   |   +---7f338435-088a-4091-bb03-9a563554e687
+|   |   +---86113774-7ccc-426d-a30f-eddb32264716
+|   |   +---8cb98751-f31a-493d-804f-4b5d52ecff58
+|   |   +---9431e7bd-75d7-4058-8f13-343464587c5a
+|   |   +---96556530-1aea-4358-9ec0-546cdb6dcbdf
+|   |   +---98245393-470e-447e-a65d-71aecdf68bbf
+|   |   +---9deeeca5-862e-4980-8666-bed275b70510
+|   |   +---b00f460b-8885-4c03-9ba8-cf2734c5a232
+|   |   +---b6e155de-448d-4c92-a781-10a681376124
+|   |   +---b83829bb-ef0d-413b-b827-1c28dee28aa8
+|   |   +---ba106b88-3bf2-4ee8-a5f0-e137ea6f86b8
+|   |   +---c6b0eede-2375-4e42-a9c2-eb64cb364070
+|   |   +---d9de4a14-ea61-4ce0-849f-934a5ec8b12e
+|   |   +---e13c28e9-01b7-464f-bd23-02edeac82915
+|   |   |       .globals.work.bin
+|   |   |       .strings.work.bin
+|   |   |       buildfingerprint.bin
+|   |   |       classloaderscopes.bin
+|   |   |       entry.bin
+|   |   |       projectfingerprint.bin
+|   |   |       work.bin
+|   |   |       _app.work.bin
+|   |   |       
+|   |   \---f1856f43-f86d-40dc-9c77-43b6db8b69fd
+|   \---vcs-1
+|           gc.properties
+|           
++---.idea
+|   |   .gitignore
+|   |   AndroidProjectSystem.xml
+|   |   compiler.xml
+|   |   deploymentTargetSelector.xml
+|   |   gradle.xml
+|   |   misc.xml
+|   |   runConfigurations.xml
+|   |   workspace.xml
+|   |   
+|   +---caches
+|   |       deviceStreaming.xml
+|   |       
+|   \---codeStyles
+|           codeStyleConfig.xml
+|           Project.xml
+|           
++---.kotlin
+|   \---sessions
++---app
+|   |   .gitignore
+|   |   build.gradle.kts
+|   |   
+|   +---build
+|   |   +---generated
+|   |   |   +---res
+|   |   |   |   \---pngs
+|   |   |   |       \---debug
+|   |   |   \---updated_navigation_xml
+|   |   |       \---debug
+|   |   +---intermediates
+|   |   |   +---aar_metadata_check
+|   |   |   |   \---debug
+|   |   |   |       \---checkDebugAarMetadata
+|   |   |   +---android_res_source_set_path_map
+|   |   |   |   \---debug
+|   |   |   |       \---mapDebugSourceSetPaths
+|   |   |   |               file-map.txt
+|   |   |   |               
+|   |   |   +---annotation_processor_list
+|   |   |   |   \---debug
+|   |   |   |       \---javaPreCompileDebug
+|   |   |   |               annotationProcessors.json
+|   |   |   |               
+|   |   |   +---apk
+|   |   |   |   \---debug
+|   |   |   |           app-debug.apk
+|   |   |   |           output-metadata.json
+|   |   |   |           
+|   |   |   +---apk_ide_redirect_file
+|   |   |   |   \---debug
+|   |   |   |       \---createDebugApkListingFileRedirect
+|   |   |   |               redirect.txt
+|   |   |   |               
+|   |   |   +---app_metadata
+|   |   |   |   \---debug
+|   |   |   |       \---writeDebugAppMetadata
+|   |   |   |               app-metadata.properties
+|   |   |   |               
+|   |   |   +---assets
+|   |   |   |   \---debug
+|   |   |   |       \---mergeDebugAssets
+|   |   |   |               fsl_model.tflite
+|   |   |   |               hand_landmarker.task
+|   |   |   |               labels.txt
+|   |   |   |               
+|   |   |   +---built_in_kotlinc
+|   |   |   |   \---debug
+|   |   |   |       \---compileDebugKotlin
+|   |   |   |           \---classes
+|   |   |   |               +---com
+|   |   |   |               |   \---example
+|   |   |   |               |       \---fslapp
+|   |   |   |               |               AppSettings$Companion.class
+|   |   |   |               |               AppSettings$Preset.class
+|   |   |   |               |               AppSettings.class
+|   |   |   |               |               CropSaver.class
+|   |   |   |               |               FslClassifier$classify$$inlined$sortedByDescending$1.class
+|   |   |   |               |               FslClassifier$Companion.class
+|   |   |   |               |               FslClassifier$Result.class
+|   |   |   |               |               FslClassifier.class
+|   |   |   |               |               HandBox.class
+|   |   |   |               |               HandTracker$Companion.class
+|   |   |   |               |               HandTracker.class
+|   |   |   |               |               HandTrackerKt.class
+|   |   |   |               |               LetterStabilizer$Output.class
+|   |   |   |               |               LetterStabilizer.class
+|   |   |   |               |               MainActivity$Companion.class
+|   |   |   |               |               MainActivity.class
+|   |   |   |               |               SettingsDialogKt$makeSlider$1.class
+|   |   |   |               |               SettingsDialogKt.class
+|   |   |   |               |               SliderRow.class
+|   |   |   |               |               
+|   |   |   |               \---META-INF
+|   |   |   |                       app.kotlin_module
+|   |   |   |                       
+|   |   |   +---compatible_screen_manifest
+|   |   |   |   \---debug
+|   |   |   |       \---createDebugCompatibleScreenManifests
+|   |   |   |               output-metadata.json
+|   |   |   |               
+|   |   |   +---compiled_navigation_res
+|   |   |   |   \---debug
+|   |   |   |       \---compileDebugNavigationResources
+|   |   |   +---compile_and_runtime_r_class_jar
+|   |   |   |   \---debug
+|   |   |   |       \---processDebugResources
+|   |   |   |               R.jar
+|   |   |   |               
+|   |   |   +---compile_r_class_jar
+|   |   |   |   \---debug
+|   |   |   |       \---generateDebugRFile
+|   |   |   |               R.jar
+|   |   |   |               
+|   |   |   +---compile_symbol_list
+|   |   |   |   \---debug
+|   |   |   |       \---generateDebugRFile
+|   |   |   |               R.txt
+|   |   |   |               
+|   |   |   +---compressed_assets
+|   |   |   |   \---debug
+|   |   |   |       \---compressDebugAssets
+|   |   |   |           \---out
+|   |   |   |               \---assets
+|   |   |   |                       fsl_model.tflite.jar
+|   |   |   |                       hand_landmarker.task.jar
+|   |   |   |                       labels.txt.jar
+|   |   |   |                       
+|   |   |   +---data_binding_layout_info_type_merge
+|   |   |   |   \---debug
+|   |   |   |       \---mergeDebugResources
+|   |   |   |           \---out
+|   |   |   +---data_binding_layout_info_type_package
+|   |   |   |   \---debug
+|   |   |   |       \---packageDebugResources
+|   |   |   |           \---out
+|   |   |   +---desugar_graph
+|   |   |   |   \---debug
+|   |   |   |       \---dexBuilderDebug
+|   |   |   |           \---out
+|   |   |   |               +---currentProject
+|   |   |   |               |   +---dirs_bucket_0
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   +---dirs_bucket_1
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   +---dirs_bucket_2
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   +---dirs_bucket_3
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   +---dirs_bucket_4
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   +---dirs_bucket_5
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   +---dirs_bucket_6
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   +---dirs_bucket_7
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   +---jar_60d2ad67050ee4377dd15659c0c7fb045d9dc1cf4f4b717b20eafab4e82bffc2_bucket_0
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   +---jar_60d2ad67050ee4377dd15659c0c7fb045d9dc1cf4f4b717b20eafab4e82bffc2_bucket_1
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   +---jar_60d2ad67050ee4377dd15659c0c7fb045d9dc1cf4f4b717b20eafab4e82bffc2_bucket_2
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   +---jar_60d2ad67050ee4377dd15659c0c7fb045d9dc1cf4f4b717b20eafab4e82bffc2_bucket_3
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   +---jar_60d2ad67050ee4377dd15659c0c7fb045d9dc1cf4f4b717b20eafab4e82bffc2_bucket_4
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   +---jar_60d2ad67050ee4377dd15659c0c7fb045d9dc1cf4f4b717b20eafab4e82bffc2_bucket_5
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   +---jar_60d2ad67050ee4377dd15659c0c7fb045d9dc1cf4f4b717b20eafab4e82bffc2_bucket_6
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   \---jar_60d2ad67050ee4377dd15659c0c7fb045d9dc1cf4f4b717b20eafab4e82bffc2_bucket_7
+|   |   |   |               |           graph.bin
+|   |   |   |               |           
+|   |   |   |               +---externalLibs
+|   |   |   |               |   +---dirs_bucket_0
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   +---dirs_bucket_1
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   +---dirs_bucket_2
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   +---dirs_bucket_3
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   +---dirs_bucket_4
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   +---dirs_bucket_5
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   +---dirs_bucket_6
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   \---dirs_bucket_7
+|   |   |   |               |           graph.bin
+|   |   |   |               |           
+|   |   |   |               +---mixedScopes
+|   |   |   |               |   +---dirs_bucket_0
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   +---dirs_bucket_1
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   +---dirs_bucket_2
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   +---dirs_bucket_3
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   +---dirs_bucket_4
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   +---dirs_bucket_5
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   +---dirs_bucket_6
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   \---dirs_bucket_7
+|   |   |   |               |           graph.bin
+|   |   |   |               |           
+|   |   |   |               \---otherProjects
+|   |   |   |                   +---dirs_bucket_0
+|   |   |   |                   |       graph.bin
+|   |   |   |                   |       
+|   |   |   |                   +---dirs_bucket_1
+|   |   |   |                   |       graph.bin
+|   |   |   |                   |       
+|   |   |   |                   +---dirs_bucket_2
+|   |   |   |                   |       graph.bin
+|   |   |   |                   |       
+|   |   |   |                   +---dirs_bucket_3
+|   |   |   |                   |       graph.bin
+|   |   |   |                   |       
+|   |   |   |                   +---dirs_bucket_4
+|   |   |   |                   |       graph.bin
+|   |   |   |                   |       
+|   |   |   |                   +---dirs_bucket_5
+|   |   |   |                   |       graph.bin
+|   |   |   |                   |       
+|   |   |   |                   +---dirs_bucket_6
+|   |   |   |                   |       graph.bin
+|   |   |   |                   |       
+|   |   |   |                   \---dirs_bucket_7
+|   |   |   |                           graph.bin
+|   |   |   |                           
+|   |   |   +---dex
+|   |   |   |   \---debug
+|   |   |   |       +---mergeExtDexDebug
+|   |   |   |       |       classes.dex
+|   |   |   |       |       classes2.dex
+|   |   |   |       |       
+|   |   |   |       +---mergeLibDexDebug
+|   |   |   |       |   +---0
+|   |   |   |       |   +---1
+|   |   |   |       |   +---10
+|   |   |   |       |   +---11
+|   |   |   |       |   +---12
+|   |   |   |       |   +---13
+|   |   |   |       |   +---14
+|   |   |   |       |   +---15
+|   |   |   |       |   +---2
+|   |   |   |       |   +---3
+|   |   |   |       |   +---4
+|   |   |   |       |   +---5
+|   |   |   |       |   +---6
+|   |   |   |       |   +---7
+|   |   |   |       |   +---8
+|   |   |   |       |   \---9
+|   |   |   |       \---mergeProjectDexDebug
+|   |   |   |           +---0
+|   |   |   |           |       classes.dex
+|   |   |   |           |       
+|   |   |   |           +---1
+|   |   |   |           +---10
+|   |   |   |           +---11
+|   |   |   |           +---12
+|   |   |   |           +---13
+|   |   |   |           +---14
+|   |   |   |           +---15
+|   |   |   |           +---2
+|   |   |   |           +---3
+|   |   |   |           +---4
+|   |   |   |           |       classes.dex
+|   |   |   |           |       
+|   |   |   |           +---5
+|   |   |   |           +---6
+|   |   |   |           +---7
+|   |   |   |           +---8
+|   |   |   |           \---9
+|   |   |   +---dex_archive_input_jar_hashes
+|   |   |   |   \---debug
+|   |   |   |       \---dexBuilderDebug
+|   |   |   |               out
+|   |   |   |               
+|   |   |   +---dex_number_of_buckets_file
+|   |   |   |   \---debug
+|   |   |   |       \---dexBuilderDebug
+|   |   |   |               out
+|   |   |   |               
+|   |   |   +---duplicate_classes_check
+|   |   |   |   \---debug
+|   |   |   |       \---checkDebugDuplicateClasses
+|   |   |   +---external_file_lib_dex_archives
+|   |   |   |   \---debug
+|   |   |   |       \---desugarDebugFileDependencies
+|   |   |   +---external_libs_dex_archive
+|   |   |   |   \---debug
+|   |   |   |       \---dexBuilderDebug
+|   |   |   |           \---out
+|   |   |   +---external_libs_dex_archive_with_artifact_transforms
+|   |   |   |   \---debug
+|   |   |   |       \---dexBuilderDebug
+|   |   |   |           \---out
+|   |   |   +---global_synthetics_dex
+|   |   |   |   \---debug
+|   |   |   |       \---generateDebugGlobalSynthetics
+|   |   |   |               classes.dex
+|   |   |   |               
+|   |   |   +---global_synthetics_external_lib
+|   |   |   |   \---debug
+|   |   |   |       \---dexBuilderDebug
+|   |   |   |           \---out
+|   |   |   +---global_synthetics_external_libs_artifact_transform
+|   |   |   |   \---debug
+|   |   |   |       \---dexBuilderDebug
+|   |   |   |           \---out
+|   |   |   +---global_synthetics_file_lib
+|   |   |   |   \---debug
+|   |   |   |       \---desugarDebugFileDependencies
+|   |   |   +---global_synthetics_mixed_scope
+|   |   |   |   \---debug
+|   |   |   |       \---dexBuilderDebug
+|   |   |   |           \---out
+|   |   |   +---global_synthetics_project
+|   |   |   |   \---debug
+|   |   |   |       \---dexBuilderDebug
+|   |   |   |           \---out
+|   |   |   +---global_synthetics_subproject
+|   |   |   |   \---debug
+|   |   |   |       \---dexBuilderDebug
+|   |   |   |           \---out
+|   |   |   +---incremental
+|   |   |   |   +---debug
+|   |   |   |   |   +---mergeDebugResources
+|   |   |   |   |   |   |   compile-file-map.properties
+|   |   |   |   |   |   |   merger.xml
+|   |   |   |   |   |   |   
+|   |   |   |   |   |   +---merged.dir
+|   |   |   |   |   |   \---stripped.dir
+|   |   |   |   |   \---packageDebugResources
+|   |   |   |   |       |   compile-file-map.properties
+|   |   |   |   |       |   merger.xml
+|   |   |   |   |       |   
+|   |   |   |   |       +---merged.dir
+|   |   |   |   |       \---stripped.dir
+|   |   |   |   +---mergeDebugAssets
+|   |   |   |   |       merger.xml
+|   |   |   |   |       
+|   |   |   |   +---mergeDebugJniLibFolders
+|   |   |   |   |       merger.xml
+|   |   |   |   |       
+|   |   |   |   +---packageDebug
+|   |   |   |   |   \---tmp
+|   |   |   |   |       \---debug
+|   |   |   |   |           |   dex-renamer-state.txt
+|   |   |   |   |           |   
+|   |   |   |   |           \---zip-cache
+|   |   |   |   |                   androidResources
+|   |   |   |   |                   javaResources0
+|   |   |   |   |                   
+|   |   |   |   \---processDebugResources
+|   |   |   |           resources-list-for-linked-resources-binary-format-debug.ap_.txt
+|   |   |   |           
+|   |   |   +---java_res_compressed_jar
+|   |   |   |   \---debug
+|   |   |   |       \---compressDebugJavaRes
+|   |   |   |               java_res.jar
+|   |   |   |               
+|   |   |   +---linked_resources_binary_format
+|   |   |   |   \---debug
+|   |   |   |       \---processDebugResources
+|   |   |   |               linked-resources-binary-format-debug.ap_
+|   |   |   |               output-metadata.json
+|   |   |   |               
+|   |   |   +---local_only_symbol_list
+|   |   |   |   \---debug
+|   |   |   |       \---parseDebugLocalResources
+|   |   |   |               R-def.txt
+|   |   |   |               
+|   |   |   +---manifest_merge_blame_file
+|   |   |   |   \---debug
+|   |   |   |       \---processDebugMainManifest
+|   |   |   |               manifest-merger-blame-debug-report.txt
+|   |   |   |               
+|   |   |   +---merged_java_res
+|   |   |   |   \---debug
+|   |   |   |       \---mergeDebugJavaResource
+|   |   |   |               base.jar
+|   |   |   |               
+|   |   |   +---merged_jni_libs
+|   |   |   |   \---debug
+|   |   |   |       \---mergeDebugJniLibFolders
+|   |   |   |           \---out
+|   |   |   +---merged_manifest
+|   |   |   |   \---debug
+|   |   |   |       \---processDebugMainManifest
+|   |   |   |               AndroidManifest.xml
+|   |   |   |               
+|   |   |   +---merged_manifests
+|   |   |   |   \---debug
+|   |   |   |       \---processDebugManifest
+|   |   |   |               AndroidManifest.xml
+|   |   |   |               output-metadata.json
+|   |   |   |               
+|   |   |   +---merged_native_libs
+|   |   |   |   \---debug
+|   |   |   |       \---mergeDebugNativeLibs
+|   |   |   |           \---out
+|   |   |   |               \---lib
+|   |   |   |                   +---arm64-v8a
+|   |   |   |                   |       libimage_processing_util_jni.so
+|   |   |   |                   |       libmediapipe_tasks_jni.so
+|   |   |   |                   |       libsurface_util_jni.so
+|   |   |   |                   |       libtensorflowlite_jni.so
+|   |   |   |                   |       
+|   |   |   |                   +---armeabi-v7a
+|   |   |   |                   |       libimage_processing_util_jni.so
+|   |   |   |                   |       libmediapipe_tasks_jni.so
+|   |   |   |                   |       libsurface_util_jni.so
+|   |   |   |                   |       libtensorflowlite_jni.so
+|   |   |   |                   |       
+|   |   |   |                   +---x86
+|   |   |   |                   |       libimage_processing_util_jni.so
+|   |   |   |                   |       libmediapipe_tasks_jni.so
+|   |   |   |                   |       libsurface_util_jni.so
+|   |   |   |                   |       libtensorflowlite_jni.so
+|   |   |   |                   |       
+|   |   |   |                   \---x86_64
+|   |   |   |                           libimage_processing_util_jni.so
+|   |   |   |                           libmediapipe_tasks_jni.so
+|   |   |   |                           libsurface_util_jni.so
+|   |   |   |                           libtensorflowlite_jni.so
+|   |   |   |                           
+|   |   |   +---merged_native_libs_blame
+|   |   |   |   \---debug
+|   |   |   |       \---mergeDebugNativeLibs
+|   |   |   |               native-libs-blame-debug-report.txt
+|   |   |   |               
+|   |   |   +---merged_res
+|   |   |   |   \---debug
+|   |   |   |       \---mergeDebugResources
+|   |   |   |               drawable_bg_card.xml.flat
+|   |   |   |               drawable_bg_circle_btn.xml.flat
+|   |   |   |               drawable_bg_dot.xml.flat
+|   |   |   |               drawable_bg_field.xml.flat
+|   |   |   |               drawable_bg_panel_top.xml.flat
+|   |   |   |               drawable_bg_pill.xml.flat
+|   |   |   |               drawable_bg_tile.xml.flat
+|   |   |   |               drawable_ic_copy.xml.flat
+|   |   |   |               drawable_ic_launcher_background.xml.flat
+|   |   |   |               drawable_ic_launcher_foreground.xml.flat
+|   |   |   |               drawable_ic_settings.xml.flat
+|   |   |   |               drawable_scrim_top.xml.flat
+|   |   |   |               layout_activity_main.xml.flat
+|   |   |   |               layout_sheet_settings.xml.flat
+|   |   |   |               mipmap-anydpi_ic_launcher.xml.flat
+|   |   |   |               mipmap-anydpi_ic_launcher_round.xml.flat
+|   |   |   |               mipmap-hdpi_ic_launcher.webp.flat
+|   |   |   |               mipmap-hdpi_ic_launcher_round.webp.flat
+|   |   |   |               mipmap-mdpi_ic_launcher.webp.flat
+|   |   |   |               mipmap-mdpi_ic_launcher_round.webp.flat
+|   |   |   |               mipmap-xhdpi_ic_launcher.webp.flat
+|   |   |   |               mipmap-xhdpi_ic_launcher_round.webp.flat
+|   |   |   |               mipmap-xxhdpi_ic_launcher.webp.flat
+|   |   |   |               mipmap-xxhdpi_ic_launcher_round.webp.flat
+|   |   |   |               mipmap-xxxhdpi_ic_launcher.webp.flat
+|   |   |   |               mipmap-xxxhdpi_ic_launcher_round.webp.flat
+|   |   |   |               values-af_values-af.arsc.flat
+|   |   |   |               values-am_values-am.arsc.flat
+|   |   |   |               values-ar_values-ar.arsc.flat
+|   |   |   |               values-as_values-as.arsc.flat
+|   |   |   |               values-az_values-az.arsc.flat
+|   |   |   |               values-b+es+419_values-b+es+419.arsc.flat
+|   |   |   |               values-b+sr+Latn_values-b+sr+Latn.arsc.flat
+|   |   |   |               values-be_values-be.arsc.flat
+|   |   |   |               values-bg_values-bg.arsc.flat
+|   |   |   |               values-bn_values-bn.arsc.flat
+|   |   |   |               values-bs_values-bs.arsc.flat
+|   |   |   |               values-ca_values-ca.arsc.flat
+|   |   |   |               values-cs_values-cs.arsc.flat
+|   |   |   |               values-da_values-da.arsc.flat
+|   |   |   |               values-de_values-de.arsc.flat
+|   |   |   |               values-el_values-el.arsc.flat
+|   |   |   |               values-en-rAU_values-en-rAU.arsc.flat
+|   |   |   |               values-en-rCA_values-en-rCA.arsc.flat
+|   |   |   |               values-en-rGB_values-en-rGB.arsc.flat
+|   |   |   |               values-en-rIN_values-en-rIN.arsc.flat
+|   |   |   |               values-en-rXC_values-en-rXC.arsc.flat
+|   |   |   |               values-es-rUS_values-es-rUS.arsc.flat
+|   |   |   |               values-es_values-es.arsc.flat
+|   |   |   |               values-et_values-et.arsc.flat
+|   |   |   |               values-eu_values-eu.arsc.flat
+|   |   |   |               values-fa_values-fa.arsc.flat
+|   |   |   |               values-fi_values-fi.arsc.flat
+|   |   |   |               values-fr-rCA_values-fr-rCA.arsc.flat
+|   |   |   |               values-fr_values-fr.arsc.flat
+|   |   |   |               values-gl_values-gl.arsc.flat
+|   |   |   |               values-gu_values-gu.arsc.flat
+|   |   |   |               values-h320dp-port-v13_values-h320dp-port-v13.arsc.flat
+|   |   |   |               values-h360dp-land-v13_values-h360dp-land-v13.arsc.flat
+|   |   |   |               values-h480dp-land-v13_values-h480dp-land-v13.arsc.flat
+|   |   |   |               values-h550dp-port-v13_values-h550dp-port-v13.arsc.flat
+|   |   |   |               values-h720dp-v13_values-h720dp-v13.arsc.flat
+|   |   |   |               values-hdpi-v4_values-hdpi-v4.arsc.flat
+|   |   |   |               values-hi_values-hi.arsc.flat
+|   |   |   |               values-hr_values-hr.arsc.flat
+|   |   |   |               values-hu_values-hu.arsc.flat
+|   |   |   |               values-hy_values-hy.arsc.flat
+|   |   |   |               values-in_values-in.arsc.flat
+|   |   |   |               values-is_values-is.arsc.flat
+|   |   |   |               values-it_values-it.arsc.flat
+|   |   |   |               values-iw_values-iw.arsc.flat
+|   |   |   |               values-ja_values-ja.arsc.flat
+|   |   |   |               values-ka_values-ka.arsc.flat
+|   |   |   |               values-kk_values-kk.arsc.flat
+|   |   |   |               values-km_values-km.arsc.flat
+|   |   |   |               values-kn_values-kn.arsc.flat
+|   |   |   |               values-ko_values-ko.arsc.flat
+|   |   |   |               values-ky_values-ky.arsc.flat
+|   |   |   |               values-land_values-land.arsc.flat
+|   |   |   |               values-large-v4_values-large-v4.arsc.flat
+|   |   |   |               values-ldltr-v21_values-ldltr-v21.arsc.flat
+|   |   |   |               values-ldrtl-v17_values-ldrtl-v17.arsc.flat
+|   |   |   |               values-lo_values-lo.arsc.flat
+|   |   |   |               values-lt_values-lt.arsc.flat
+|   |   |   |               values-lv_values-lv.arsc.flat
+|   |   |   |               values-mk_values-mk.arsc.flat
+|   |   |   |               values-ml_values-ml.arsc.flat
+|   |   |   |               values-mn_values-mn.arsc.flat
+|   |   |   |               values-mr_values-mr.arsc.flat
+|   |   |   |               values-ms_values-ms.arsc.flat
+|   |   |   |               values-my_values-my.arsc.flat
+|   |   |   |               values-nb_values-nb.arsc.flat
+|   |   |   |               values-ne_values-ne.arsc.flat
+|   |   |   |               values-night-v8_values-night-v8.arsc.flat
+|   |   |   |               values-nl_values-nl.arsc.flat
+|   |   |   |               values-or_values-or.arsc.flat
+|   |   |   |               values-pa_values-pa.arsc.flat
+|   |   |   |               values-pl_values-pl.arsc.flat
+|   |   |   |               values-port_values-port.arsc.flat
+|   |   |   |               values-pt-rBR_values-pt-rBR.arsc.flat
+|   |   |   |               values-pt-rPT_values-pt-rPT.arsc.flat
+|   |   |   |               values-pt_values-pt.arsc.flat
+|   |   |   |               values-ro_values-ro.arsc.flat
+|   |   |   |               values-ru_values-ru.arsc.flat
+|   |   |   |               values-si_values-si.arsc.flat
+|   |   |   |               values-sk_values-sk.arsc.flat
+|   |   |   |               values-sl_values-sl.arsc.flat
+|   |   |   |               values-small-v4_values-small-v4.arsc.flat
+|   |   |   |               values-sq_values-sq.arsc.flat
+|   |   |   |               values-sr_values-sr.arsc.flat
+|   |   |   |               values-sv_values-sv.arsc.flat
+|   |   |   |               values-sw600dp-v13_values-sw600dp-v13.arsc.flat
+|   |   |   |               values-sw_values-sw.arsc.flat
+|   |   |   |               values-ta_values-ta.arsc.flat
+|   |   |   |               values-te_values-te.arsc.flat
+|   |   |   |               values-th_values-th.arsc.flat
+|   |   |   |               values-tl_values-tl.arsc.flat
+|   |   |   |               values-tr_values-tr.arsc.flat
+|   |   |   |               values-uk_values-uk.arsc.flat
+|   |   |   |               values-ur_values-ur.arsc.flat
+|   |   |   |               values-uz_values-uz.arsc.flat
+|   |   |   |               values-v16_values-v16.arsc.flat
+|   |   |   |               values-v17_values-v17.arsc.flat
+|   |   |   |               values-v18_values-v18.arsc.flat
+|   |   |   |               values-v21_values-v21.arsc.flat
+|   |   |   |               values-v22_values-v22.arsc.flat
+|   |   |   |               values-v23_values-v23.arsc.flat
+|   |   |   |               values-v24_values-v24.arsc.flat
+|   |   |   |               values-v25_values-v25.arsc.flat
+|   |   |   |               values-v26_values-v26.arsc.flat
+|   |   |   |               values-v28_values-v28.arsc.flat
+|   |   |   |               values-v31_values-v31.arsc.flat
+|   |   |   |               values-vi_values-vi.arsc.flat
+|   |   |   |               values-w320dp-land-v13_values-w320dp-land-v13.arsc.flat
+|   |   |   |               values-w360dp-port-v13_values-w360dp-port-v13.arsc.flat
+|   |   |   |               values-w400dp-port-v13_values-w400dp-port-v13.arsc.flat
+|   |   |   |               values-w600dp-land-v13_values-w600dp-land-v13.arsc.flat
+|   |   |   |               values-watch-v20_values-watch-v20.arsc.flat
+|   |   |   |               values-watch-v21_values-watch-v21.arsc.flat
+|   |   |   |               values-xlarge-v4_values-xlarge-v4.arsc.flat
+|   |   |   |               values-zh-rCN_values-zh-rCN.arsc.flat
+|   |   |   |               values-zh-rHK_values-zh-rHK.arsc.flat
+|   |   |   |               values-zh-rTW_values-zh-rTW.arsc.flat
+|   |   |   |               values-zu_values-zu.arsc.flat
+|   |   |   |               values_values.arsc.flat
+|   |   |   |               xml_backup_rules.xml.flat
+|   |   |   |               xml_data_extraction_rules.xml.flat
+|   |   |   |               
+|   |   |   +---merged_res_blame_folder
+|   |   |   |   \---debug
+|   |   |   |       \---mergeDebugResources
+|   |   |   |           \---out
+|   |   |   |               +---multi-v2
+|   |   |   |               |       mergeDebugResources.json
+|   |   |   |               |       values-af.json
+|   |   |   |               |       values-am.json
+|   |   |   |               |       values-ar.json
+|   |   |   |               |       values-as.json
+|   |   |   |               |       values-az.json
+|   |   |   |               |       values-b+es+419.json
+|   |   |   |               |       values-b+sr+Latn.json
+|   |   |   |               |       values-be.json
+|   |   |   |               |       values-bg.json
+|   |   |   |               |       values-bn.json
+|   |   |   |               |       values-bs.json
+|   |   |   |               |       values-ca.json
+|   |   |   |               |       values-cs.json
+|   |   |   |               |       values-da.json
+|   |   |   |               |       values-de.json
+|   |   |   |               |       values-el.json
+|   |   |   |               |       values-en-rAU.json
+|   |   |   |               |       values-en-rCA.json
+|   |   |   |               |       values-en-rGB.json
+|   |   |   |               |       values-en-rIN.json
+|   |   |   |               |       values-en-rXC.json
+|   |   |   |               |       values-es-rUS.json
+|   |   |   |               |       values-es.json
+|   |   |   |               |       values-et.json
+|   |   |   |               |       values-eu.json
+|   |   |   |               |       values-fa.json
+|   |   |   |               |       values-fi.json
+|   |   |   |               |       values-fr-rCA.json
+|   |   |   |               |       values-fr.json
+|   |   |   |               |       values-gl.json
+|   |   |   |               |       values-gu.json
+|   |   |   |               |       values-h320dp-port-v13.json
+|   |   |   |               |       values-h360dp-land-v13.json
+|   |   |   |               |       values-h480dp-land-v13.json
+|   |   |   |               |       values-h550dp-port-v13.json
+|   |   |   |               |       values-h720dp-v13.json
+|   |   |   |               |       values-hdpi-v4.json
+|   |   |   |               |       values-hi.json
+|   |   |   |               |       values-hr.json
+|   |   |   |               |       values-hu.json
+|   |   |   |               |       values-hy.json
+|   |   |   |               |       values-in.json
+|   |   |   |               |       values-is.json
+|   |   |   |               |       values-it.json
+|   |   |   |               |       values-iw.json
+|   |   |   |               |       values-ja.json
+|   |   |   |               |       values-ka.json
+|   |   |   |               |       values-kk.json
+|   |   |   |               |       values-km.json
+|   |   |   |               |       values-kn.json
+|   |   |   |               |       values-ko.json
+|   |   |   |               |       values-ky.json
+|   |   |   |               |       values-land.json
+|   |   |   |               |       values-large-v4.json
+|   |   |   |               |       values-ldltr-v21.json
+|   |   |   |               |       values-ldrtl-v17.json
+|   |   |   |               |       values-lo.json
+|   |   |   |               |       values-lt.json
+|   |   |   |               |       values-lv.json
+|   |   |   |               |       values-mk.json
+|   |   |   |               |       values-ml.json
+|   |   |   |               |       values-mn.json
+|   |   |   |               |       values-mr.json
+|   |   |   |               |       values-ms.json
+|   |   |   |               |       values-my.json
+|   |   |   |               |       values-nb.json
+|   |   |   |               |       values-ne.json
+|   |   |   |               |       values-night-v8.json
+|   |   |   |               |       values-nl.json
+|   |   |   |               |       values-or.json
+|   |   |   |               |       values-pa.json
+|   |   |   |               |       values-pl.json
+|   |   |   |               |       values-port.json
+|   |   |   |               |       values-pt-rBR.json
+|   |   |   |               |       values-pt-rPT.json
+|   |   |   |               |       values-pt.json
+|   |   |   |               |       values-ro.json
+|   |   |   |               |       values-ru.json
+|   |   |   |               |       values-si.json
+|   |   |   |               |       values-sk.json
+|   |   |   |               |       values-sl.json
+|   |   |   |               |       values-small-v4.json
+|   |   |   |               |       values-sq.json
+|   |   |   |               |       values-sr.json
+|   |   |   |               |       values-sv.json
+|   |   |   |               |       values-sw.json
+|   |   |   |               |       values-sw600dp-v13.json
+|   |   |   |               |       values-ta.json
+|   |   |   |               |       values-te.json
+|   |   |   |               |       values-th.json
+|   |   |   |               |       values-tl.json
+|   |   |   |               |       values-tr.json
+|   |   |   |               |       values-uk.json
+|   |   |   |               |       values-ur.json
+|   |   |   |               |       values-uz.json
+|   |   |   |               |       values-v16.json
+|   |   |   |               |       values-v17.json
+|   |   |   |               |       values-v18.json
+|   |   |   |               |       values-v21.json
+|   |   |   |               |       values-v22.json
+|   |   |   |               |       values-v23.json
+|   |   |   |               |       values-v24.json
+|   |   |   |               |       values-v25.json
+|   |   |   |               |       values-v26.json
+|   |   |   |               |       values-v28.json
+|   |   |   |               |       values-v31.json
+|   |   |   |               |       values-vi.json
+|   |   |   |               |       values-w320dp-land-v13.json
+|   |   |   |               |       values-w360dp-port-v13.json
+|   |   |   |               |       values-w400dp-port-v13.json
+|   |   |   |               |       values-w600dp-land-v13.json
+|   |   |   |               |       values-watch-v20.json
+|   |   |   |               |       values-watch-v21.json
+|   |   |   |               |       values-xlarge-v4.json
+|   |   |   |               |       values-zh-rCN.json
+|   |   |   |               |       values-zh-rHK.json
+|   |   |   |               |       values-zh-rTW.json
+|   |   |   |               |       values-zu.json
+|   |   |   |               |       values.json
+|   |   |   |               |       
+|   |   |   |               \---single
+|   |   |   |                       mergeDebugResources.json
+|   |   |   |                       
+|   |   |   +---merged_test_only_native_libs
+|   |   |   |   \---debug
+|   |   |   |       \---mergeDebugNativeLibs
+|   |   |   |           \---out
+|   |   |   +---mixed_scope_dex_archive
+|   |   |   |   \---debug
+|   |   |   |       \---dexBuilderDebug
+|   |   |   |           \---out
+|   |   |   +---navigation_json
+|   |   |   |   \---debug
+|   |   |   |       \---extractDeepLinksDebug
+|   |   |   |               navigation.json
+|   |   |   |               
+|   |   |   +---nested_resources_validation_report
+|   |   |   |   \---debug
+|   |   |   |       \---generateDebugResources
+|   |   |   |               nestedResourcesValidationReport.txt
+|   |   |   |               
+|   |   |   +---packaged_manifests
+|   |   |   |   \---debug
+|   |   |   |       \---processDebugManifestForPackage
+|   |   |   |               AndroidManifest.xml
+|   |   |   |               output-metadata.json
+|   |   |   |               
+|   |   |   +---packaged_res
+|   |   |   |   \---debug
+|   |   |   |       \---packageDebugResources
+|   |   |   |           +---drawable
+|   |   |   |           |       bg_card.xml
+|   |   |   |           |       bg_circle_btn.xml
+|   |   |   |           |       bg_dot.xml
+|   |   |   |           |       bg_field.xml
+|   |   |   |           |       bg_panel_top.xml
+|   |   |   |           |       bg_pill.xml
+|   |   |   |           |       bg_tile.xml
+|   |   |   |           |       ic_copy.xml
+|   |   |   |           |       ic_launcher_background.xml
+|   |   |   |           |       ic_launcher_foreground.xml
+|   |   |   |           |       ic_settings.xml
+|   |   |   |           |       scrim_top.xml
+|   |   |   |           |       
+|   |   |   |           +---layout
+|   |   |   |           |       activity_main.xml
+|   |   |   |           |       sheet_settings.xml
+|   |   |   |           |       
+|   |   |   |           +---mipmap-anydpi-v4
+|   |   |   |           |       ic_launcher.xml
+|   |   |   |           |       ic_launcher_round.xml
+|   |   |   |           |       
+|   |   |   |           +---mipmap-hdpi-v4
+|   |   |   |           |       ic_launcher.webp
+|   |   |   |           |       ic_launcher_round.webp
+|   |   |   |           |       
+|   |   |   |           +---mipmap-mdpi-v4
+|   |   |   |           |       ic_launcher.webp
+|   |   |   |           |       ic_launcher_round.webp
+|   |   |   |           |       
+|   |   |   |           +---mipmap-xhdpi-v4
+|   |   |   |           |       ic_launcher.webp
+|   |   |   |           |       ic_launcher_round.webp
+|   |   |   |           |       
+|   |   |   |           +---mipmap-xxhdpi-v4
+|   |   |   |           |       ic_launcher.webp
+|   |   |   |           |       ic_launcher_round.webp
+|   |   |   |           |       
+|   |   |   |           +---mipmap-xxxhdpi-v4
+|   |   |   |           |       ic_launcher.webp
+|   |   |   |           |       ic_launcher_round.webp
+|   |   |   |           |       
+|   |   |   |           +---values
+|   |   |   |           |       values.xml
+|   |   |   |           |       
+|   |   |   |           +---values-night-v8
+|   |   |   |           |       values-night-v8.xml
+|   |   |   |           |       
+|   |   |   |           \---xml
+|   |   |   |                   backup_rules.xml
+|   |   |   |                   data_extraction_rules.xml
+|   |   |   |                   
+|   |   |   +---project_dex_archive
+|   |   |   |   \---debug
+|   |   |   |       \---dexBuilderDebug
+|   |   |   |           \---out
+|   |   |   |               |   4f3badde7e6666a1c90bf0064b16757c29caae924ff018534632781cff880ff2_0.jar
+|   |   |   |               |   4f3badde7e6666a1c90bf0064b16757c29caae924ff018534632781cff880ff2_1.jar
+|   |   |   |               |   4f3badde7e6666a1c90bf0064b16757c29caae924ff018534632781cff880ff2_2.jar
+|   |   |   |               |   4f3badde7e6666a1c90bf0064b16757c29caae924ff018534632781cff880ff2_3.jar
+|   |   |   |               |   4f3badde7e6666a1c90bf0064b16757c29caae924ff018534632781cff880ff2_4.jar
+|   |   |   |               |   4f3badde7e6666a1c90bf0064b16757c29caae924ff018534632781cff880ff2_5.jar
+|   |   |   |               |   4f3badde7e6666a1c90bf0064b16757c29caae924ff018534632781cff880ff2_6.jar
+|   |   |   |               |   4f3badde7e6666a1c90bf0064b16757c29caae924ff018534632781cff880ff2_7.jar
+|   |   |   |               |   
+|   |   |   |               \---com
+|   |   |   |                   \---example
+|   |   |   |                       \---fslapp
+|   |   |   |                               AppSettings$Companion.dex
+|   |   |   |                               AppSettings$Preset.dex
+|   |   |   |                               AppSettings.dex
+|   |   |   |                               CropSaver.dex
+|   |   |   |                               FslClassifier$classify$$inlined$sortedByDescending$1.dex
+|   |   |   |                               FslClassifier$Companion.dex
+|   |   |   |                               FslClassifier$Result.dex
+|   |   |   |                               FslClassifier.dex
+|   |   |   |                               HandBox.dex
+|   |   |   |                               HandTracker$Companion.dex
+|   |   |   |                               HandTracker.dex
+|   |   |   |                               HandTrackerKt.dex
+|   |   |   |                               LetterStabilizer$Output.dex
+|   |   |   |                               LetterStabilizer.dex
+|   |   |   |                               MainActivity$Companion.dex
+|   |   |   |                               MainActivity.dex
+|   |   |   |                               SettingsDialogKt$makeSlider$1.dex
+|   |   |   |                               SettingsDialogKt.dex
+|   |   |   |                               SliderRow.dex
+|   |   |   |                               
+|   |   |   +---runtime_symbol_list
+|   |   |   |   \---debug
+|   |   |   |       \---processDebugResources
+|   |   |   |               R.txt
+|   |   |   |               
+|   |   |   +---signing_config_versions
+|   |   |   |   \---debug
+|   |   |   |       \---writeDebugSigningConfigVersions
+|   |   |   |               signing-config-versions.json
+|   |   |   |               
+|   |   |   +---stable_resource_ids_file
+|   |   |   |   \---debug
+|   |   |   |       \---processDebugResources
+|   |   |   |               stableIds.txt
+|   |   |   |               
+|   |   |   +---stripped_native_libs
+|   |   |   |   \---debug
+|   |   |   |       \---stripDebugDebugSymbols
+|   |   |   |           \---out
+|   |   |   |               \---lib
+|   |   |   |                   +---arm64-v8a
+|   |   |   |                   |       libimage_processing_util_jni.so
+|   |   |   |                   |       libmediapipe_tasks_jni.so
+|   |   |   |                   |       libsurface_util_jni.so
+|   |   |   |                   |       libtensorflowlite_jni.so
+|   |   |   |                   |       
+|   |   |   |                   +---armeabi-v7a
+|   |   |   |                   |       libimage_processing_util_jni.so
+|   |   |   |                   |       libmediapipe_tasks_jni.so
+|   |   |   |                   |       libsurface_util_jni.so
+|   |   |   |                   |       libtensorflowlite_jni.so
+|   |   |   |                   |       
+|   |   |   |                   +---x86
+|   |   |   |                   |       libimage_processing_util_jni.so
+|   |   |   |                   |       libmediapipe_tasks_jni.so
+|   |   |   |                   |       libsurface_util_jni.so
+|   |   |   |                   |       libtensorflowlite_jni.so
+|   |   |   |                   |       
+|   |   |   |                   \---x86_64
+|   |   |   |                           libimage_processing_util_jni.so
+|   |   |   |                           libmediapipe_tasks_jni.so
+|   |   |   |                           libsurface_util_jni.so
+|   |   |   |                           libtensorflowlite_jni.so
+|   |   |   |                           
+|   |   |   +---sub_project_dex_archive
+|   |   |   |   \---debug
+|   |   |   |       \---dexBuilderDebug
+|   |   |   |           \---out
+|   |   |   +---symbol_list_with_package_name
+|   |   |   |   \---debug
+|   |   |   |       \---generateDebugRFile
+|   |   |   |               package-aware-r.txt
+|   |   |   |               
+|   |   |   \---validate_signing_config
+|   |   |       \---debug
+|   |   |           \---validateSigningDebug
+|   |   +---kotlin
+|   |   |   \---compileDebugKotlin
+|   |   |       +---cacheable
+|   |   |       |   |   last-build.bin
+|   |   |       |   |   
+|   |   |       |   \---caches-jvm
+|   |   |       |       +---inputs
+|   |   |       |       |       source-to-output.tab
+|   |   |       |       |       source-to-output.tab.keystream
+|   |   |       |       |       source-to-output.tab.keystream.len
+|   |   |       |       |       source-to-output.tab.len
+|   |   |       |       |       source-to-output.tab.values.at
+|   |   |       |       |       source-to-output.tab_i
+|   |   |       |       |       source-to-output.tab_i.len
+|   |   |       |       |       
+|   |   |       |       +---jvm
+|   |   |       |       |   \---kotlin
+|   |   |       |       |           class-attributes.tab
+|   |   |       |       |           class-attributes.tab.keystream
+|   |   |       |       |           class-attributes.tab.keystream.len
+|   |   |       |       |           class-attributes.tab.len
+|   |   |       |       |           class-attributes.tab.values.at
+|   |   |       |       |           class-attributes.tab_i
+|   |   |       |       |           class-attributes.tab_i.len
+|   |   |       |       |           class-fq-name-to-source.tab
+|   |   |       |       |           class-fq-name-to-source.tab.keystream
+|   |   |       |       |           class-fq-name-to-source.tab.keystream.len
+|   |   |       |       |           class-fq-name-to-source.tab.len
+|   |   |       |       |           class-fq-name-to-source.tab.values.at
+|   |   |       |       |           class-fq-name-to-source.tab_i
+|   |   |       |       |           class-fq-name-to-source.tab_i.len
+|   |   |       |       |           constants.tab
+|   |   |       |       |           constants.tab.keystream
+|   |   |       |       |           constants.tab.keystream.len
+|   |   |       |       |           constants.tab.len
+|   |   |       |       |           constants.tab.values.at
+|   |   |       |       |           constants.tab_i
+|   |   |       |       |           constants.tab_i.len
+|   |   |       |       |           internal-name-to-source.tab
+|   |   |       |       |           internal-name-to-source.tab.keystream
+|   |   |       |       |           internal-name-to-source.tab.keystream.len
+|   |   |       |       |           internal-name-to-source.tab.len
+|   |   |       |       |           internal-name-to-source.tab.values.at
+|   |   |       |       |           internal-name-to-source.tab_i
+|   |   |       |       |           internal-name-to-source.tab_i.len
+|   |   |       |       |           package-parts.tab
+|   |   |       |       |           package-parts.tab.keystream
+|   |   |       |       |           package-parts.tab.keystream.len
+|   |   |       |       |           package-parts.tab.len
+|   |   |       |       |           package-parts.tab.values.at
+|   |   |       |       |           package-parts.tab_i
+|   |   |       |       |           package-parts.tab_i.len
+|   |   |       |       |           proto.tab
+|   |   |       |       |           proto.tab.keystream
+|   |   |       |       |           proto.tab.keystream.len
+|   |   |       |       |           proto.tab.len
+|   |   |       |       |           proto.tab.values.at
+|   |   |       |       |           proto.tab_i
+|   |   |       |       |           proto.tab_i.len
+|   |   |       |       |           source-to-classes.tab
+|   |   |       |       |           source-to-classes.tab.keystream
+|   |   |       |       |           source-to-classes.tab.keystream.len
+|   |   |       |       |           source-to-classes.tab.len
+|   |   |       |       |           source-to-classes.tab.values.at
+|   |   |       |       |           source-to-classes.tab_i
+|   |   |       |       |           source-to-classes.tab_i.len
+|   |   |       |       |           subtypes.tab
+|   |   |       |       |           subtypes.tab.keystream
+|   |   |       |       |           subtypes.tab.keystream.len
+|   |   |       |       |           subtypes.tab.len
+|   |   |       |       |           subtypes.tab.values.at
+|   |   |       |       |           subtypes.tab_i
+|   |   |       |       |           subtypes.tab_i.len
+|   |   |       |       |           supertypes.tab
+|   |   |       |       |           supertypes.tab.keystream
+|   |   |       |       |           supertypes.tab.keystream.len
+|   |   |       |       |           supertypes.tab.len
+|   |   |       |       |           supertypes.tab.values.at
+|   |   |       |       |           supertypes.tab_i
+|   |   |       |       |           supertypes.tab_i.len
+|   |   |       |       |           
+|   |   |       |       \---lookups
+|   |   |       |               counters.tab
+|   |   |       |               file-to-id.tab
+|   |   |       |               file-to-id.tab.keystream
+|   |   |       |               file-to-id.tab.keystream.len
+|   |   |       |               file-to-id.tab.len
+|   |   |       |               file-to-id.tab.values.at
+|   |   |       |               file-to-id.tab_i
+|   |   |       |               file-to-id.tab_i.len
+|   |   |       |               id-to-file.tab
+|   |   |       |               id-to-file.tab.keystream
+|   |   |       |               id-to-file.tab.keystream.len
+|   |   |       |               id-to-file.tab.len
+|   |   |       |               id-to-file.tab.values.at
+|   |   |       |               id-to-file.tab_i
+|   |   |       |               id-to-file.tab_i.len
+|   |   |       |               lookups.tab
+|   |   |       |               lookups.tab.keystream
+|   |   |       |               lookups.tab.keystream.len
+|   |   |       |               lookups.tab.len
+|   |   |       |               lookups.tab.values
+|   |   |       |               lookups.tab.values.at
+|   |   |       |               lookups.tab.values.s
+|   |   |       |               lookups.tab_i
+|   |   |       |               lookups.tab_i.len
+|   |   |       |               
+|   |   |       +---classpath-snapshot
+|   |   |       |       shrunk-classpath-snapshot.bin
+|   |   |       |       
+|   |   |       \---local-state
+|   |   \---outputs
+|   |       +---apk
+|   |       |   \---debug
+|   |       |           app-debug.apk
+|   |       |           output-metadata.json
+|   |       |           
+|   |       \---logs
+|   |               manifest-merger-debug-report.txt
+|   |               
+|   \---src
+|       +---androidTest
+|       |   \---java
+|       |       \---com
+|       |           \---example
+|       |               \---fslapp
+|       |                       ExampleInstrumentedTest.kt
+|       |                       
+|       +---main
+|       |   |   AndroidManifest.xml
+|       |   |   
+|       |   +---assets
+|       |   |       fsl_model.tflite
+|       |   |       hand_landmarker.task
+|       |   |       labels.txt
+|       |   |       
+|       |   +---java
+|       |   |   \---com
+|       |   |       \---example
+|       |   |           \---fslapp
+|       |   |                   CropSaver.kt
+|       |   |                   FslClassifier.kt
+|       |   |                   HandTracker.kt
+|       |   |                   LetterStabilizer.kt
+|       |   |                   MainActivity.kt
+|       |   |                   Settings.kt
+|       |   |                   SettingsDialog.kt
+|       |   |                   
+|       |   +---keepRules
+|       |   |       rules.keep
+|       |   |       
+|       |   \---res
+|       |       +---drawable
+|       |       |       bg_card.xml
+|       |       |       bg_circle_btn.xml
+|       |       |       bg_dot.xml
+|       |       |       bg_field.xml
+|       |       |       bg_panel_top.xml
+|       |       |       bg_pill.xml
+|       |       |       bg_tile.xml
+|       |       |       ic_copy.xml
+|       |       |       ic_launcher_background.xml
+|       |       |       ic_launcher_foreground.xml
+|       |       |       ic_settings.xml
+|       |       |       scrim_top.xml
+|       |       |       
+|       |       +---layout
+|       |       |       activity_main.xml
+|       |       |       sheet_settings.xml
+|       |       |       
+|       |       +---mipmap-anydpi
+|       |       |       ic_launcher.xml
+|       |       |       ic_launcher_round.xml
+|       |       |       
+|       |       +---mipmap-hdpi
+|       |       |       ic_launcher.webp
+|       |       |       ic_launcher_round.webp
+|       |       |       
+|       |       +---mipmap-mdpi
+|       |       |       ic_launcher.webp
+|       |       |       ic_launcher_round.webp
+|       |       |       
+|       |       +---mipmap-xhdpi
+|       |       |       ic_launcher.webp
+|       |       |       ic_launcher_round.webp
+|       |       |       
+|       |       +---mipmap-xxhdpi
+|       |       |       ic_launcher.webp
+|       |       |       ic_launcher_round.webp
+|       |       |       
+|       |       +---mipmap-xxxhdpi
+|       |       |       ic_launcher.webp
+|       |       |       ic_launcher_round.webp
+|       |       |       
+|       |       +---values
+|       |       |       colors.xml
+|       |       |       strings.xml
+|       |       |       themes.xml
+|       |       |       
+|       |       +---values-night
+|       |       |       themes.xml
+|       |       |       
+|       |       \---xml
+|       |               backup_rules.xml
+|       |               data_extraction_rules.xml
+|       |               
+|       \---test
+|           \---java
+|               \---com
+|                   \---example
+|                       \---fslapp
+|                               ExampleUnitTest.kt
+|                               LetterStabilizerTest.kt
+|                               
++---build
+|   \---reports
+|       \---configuration-cache
+|           +---2ck0ivlr5u8ukxh7l4i0kpzpv
+|           |   +---1bnfi54t9rxuarw4dtgw9y3pm
+|           |   |       configuration-cache-report.html
+|           |   |       
+|           |   +---2ih9a4gmpnjxux663usxe1s64
+|           |   |       configuration-cache-report.html
+|           |   |       
+|           |   +---8ez4g3abox6d9yz6adhnzjdyj
+|           |   |       configuration-cache-report.html
+|           |   |       
+|           |   +---e7zntb5wnstq30dykf6fnvmk2
+|           |   |       configuration-cache-report.html
+|           |   |       
+|           |   +---f3bmul33hdm4c8bxcarawdooq
+|           |   |       configuration-cache-report.html
+|           |   |       
+|           |   +---njnr1qxav7m66zxselhqs4u5
+|           |   |       configuration-cache-report.html
+|           |   |       
+|           |   \---zd1shmvs76doh2q75c8y3w50
+|           |           configuration-cache-report.html
+|           |           
+|           \---3z8pi3b0i081vbbub314tci1i
+|               \---1rrgsz7fd34iexdvj7l91hs7o
+|                       configuration-cache-report.html
+|                       
+\---gradle
+    |   gradle-daemon-jvm.properties
+    |   libs.versions.toml
+    |   
+    \---wrapper
+            gradle-wrapper.jar
+            gradle-wrapper.properties
+            

@@ -1,0 +1,9 @@
+local.properties
+.gradle/
+build/
+.idea/
+*.iml
+captures/
+.cxx/
+__pycache__/
+.ipynb_checkpoints/

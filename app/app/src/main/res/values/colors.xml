@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="accent">#FF8B7CF6</color>
+    <color name="panel">#F2121419</color>
+    <color name="tile">#26FFFFFF</color>
+    <color name="tonal">#FF2A2D3A</color>
+    <color name="text_secondary">#B3FFFFFF</color>
+    <color name="text_faint">#99FFFFFF</color>
+    <color name="hand_on">#FF3DDC97</color>
+    <color name="hand_off">#FF8A8F9C</color>
+</resources>

@@ -1,0 +1,25 @@
+{
+  "results": {
+    "original": {
+      "fsl_val": {
+        "accuracy": 0.8909426987060998,
+        "macro_f1": 0.8883185179786208
+      }
+    },
+    "phone_v1": {
+      "fsl_val": {
+        "accuracy": 0.8964879852125693,
+        "macro_f1": 0.8913598520290466
+      }
+    },
+    "phone_v2": {
+      "fsl_val": {
+        "accuracy": 0.9094269870609981,
+        "macro_f1": 0.9058386869396292
+      }
+    }
+  },
+  "baseline_for_decision": "phone_v1",
+  "have_test": false,
+  "export_recommended": false
+}

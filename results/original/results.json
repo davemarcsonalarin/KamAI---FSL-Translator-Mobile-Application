@@ -1,0 +1,78 @@
+{
+  "selected_model": "mobilenetv2",
+  "img_size": 160,
+  "classes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y"
+  ],
+  "val": {
+    "baseline_cnn": {
+      "accuracy": 0.6524953789279113,
+      "macro_precision": 0.6992828793901694,
+      "macro_recall": 0.6622324978060745,
+      "macro_f1": 0.6557161474518023
+    },
+    "mobilenetv2": {
+      "accuracy": 0.8909426987060998,
+      "macro_precision": 0.895771956944808,
+      "macro_recall": 0.8933475365990661,
+      "macro_f1": 0.8883185179786208
+    }
+  },
+  "test": {
+    "baseline_cnn": {
+      "accuracy": 0.6673427991886409,
+      "macro_precision": 0.7068552325018048,
+      "macro_recall": 0.6577068475123404,
+      "macro_f1": 0.6533148147752782
+    },
+    "mobilenetv2": {
+      "accuracy": 0.8661257606490872,
+      "macro_precision": 0.8685077952078046,
+      "macro_recall": 0.8624931469553575,
+      "macro_f1": 0.8563510980467687
+    }
+  },
+  "tflite": {
+    "float32": {
+      "size_mb": 9.01,
+      "test_accuracy": 0.8661257606490872,
+      "test_macro_f1": 0.8563510980467687,
+      "desktop_latency_ms": 4.06
+    },
+    "float16": {
+      "size_mb": 4.57,
+      "test_accuracy": 0.8661257606490872,
+      "test_macro_f1": 0.8564613000526906,
+      "desktop_latency_ms": 3.75
+    },
+    "int8": {
+      "size_mb": 2.76,
+      "test_accuracy": 0.8438133874239351,
+      "test_macro_f1": 0.8296224230283991,
+      "desktop_latency_ms": 4.03
+    }
+  }
+}

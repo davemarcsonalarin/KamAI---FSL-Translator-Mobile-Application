@@ -1,0 +1,23 @@
+{
+  "original": {
+    "fsl_val": {
+      "accuracy": 0.8909426987060998,
+      "macro_f1": 0.8883185179786208
+    },
+    "person2": {
+      "accuracy": 0.532033426183844,
+      "macro_f1": 0.5140453785906907
+    }
+  },
+  "continued": {
+    "fsl_val": {
+      "accuracy": 0.8964879852125693,
+      "macro_f1": 0.8913598520290466
+    },
+    "person2": {
+      "accuracy": 0.7253481894150418,
+      "macro_f1": 0.7023556978127367
+    }
+  },
+  "export_recommended": true
+}

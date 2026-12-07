@@ -4,10 +4,10 @@
 
 | Source | What | Link / license |
 |---|---|---|
-| Kaggle FSL fingerspelling set (Porton) | Public FSL letter images | https://www.kaggle.com/datasets/japorton/fsl-dataset, [CHECK LICENSE ON KAGGLE PAGE] |
-| Team phone data | Hand crops recorded by the two team members with a phone | sample in data/phone_data_sample/ (10 frames per letter per person), full set: [DRIVE LINK] |
+| Kaggle FSL fingerspelling set (Porton) | Public FSL letter images | https://www.kaggle.com/datasets/japorton/fsl-dataset, license CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). |
+| Team phone data | Hand crops recorded by the two team members with a phone | sample in data/phone_data_sample/ (10 frames per letter per person), full set: https://drive.google.com/drive/folders/1scLDdHBtmFaxoQLCF2LXbj5fsK2JhU1M?usp=sharing |
 
-An ASL set (Mendeley Data, https://data.mendeley.com/datasets/jdyksv2jhh/1, license [CHECK ON PAGE]) was tested in a pooled experiment. It did not help and is not in the final model.
+An ASL set (Mendeley Data, https://data.mendeley.com/datasets/jdyksv2jhh/1, license CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)) was tested in a pooled experiment. It did not help and is not in the final model.
 
 ## Classes
 
@@ -61,7 +61,7 @@ Because frames come from video bursts, many crops are near-duplicates of each ot
 
 ## Consent and privacy
 
-- The phone data is hand images of the two team members, collected by the people themselves. Both agreed to its use and sharing. [CONFIRM GROUPMATE AGREES BEFORE PUBLISHING THE LINK]
+- The phone data is hand images of the two team members, collected by the people themselves. Both agreed to its use and sharing.
 - Crops are hand-only, with no faces.
 - The Kaggle set is public and used under its license.
 

@@ -9,7 +9,7 @@ An offline, real-time Android app that reads Filipino Sign Language (FSL) finger
 - **Instructor:** Issa Joyce C. Carsula
 - **Team:** Dave Marcson S. Alarin, Razel Sweet G. Gallardo
 
-[SCREENSHOT OR GIF HERE: docs/screenshots/app.png]
+![KamAI app](docs/screenshots/screenshot.png)
 
 ## What it does
 
@@ -79,10 +79,6 @@ Full details are in [`docs/MODEL.md`](docs/MODEL.md).
 - Less accurate in poor lighting or cluttered backgrounds.
 - The model overfits (train about 97% vs val about 90%). More people would help more than more epochs.
 
-## Changes from the approved proposal
-
-See [`docs/CHANGES_FROM_PROPOSAL.md`](docs/CHANGES_FROM_PROPOSAL.md).
-
 ## AI tool disclosure
 
 Claude (Anthropic) was used for code, model training scripts, documentation and report drafting. The team can explain all components.
@@ -91,16 +87,16 @@ Claude (Anthropic) was used for code, model training scripts, documentation and 
 
 See [`docs/DATASET.md`](docs/DATASET.md). Datasets are not stored in this repo.
 
-- FSL fingerspelling (Kaggle): https://www.kaggle.com/datasets/japorton/fsl-dataset, license [CHECK LICENSE ON KAGGLE PAGE]
-- Team phone crops (hand-only): sample in data/phone_data_sample/ (10 frames per letter per person), full set: [DRIVE LINK]
+- FSL fingerspelling (Kaggle): https://www.kaggle.com/datasets/japorton/fsl-dataset, license CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+- Team phone crops (hand-only): sample in data/phone_data_sample/ (10 frames per letter per person), full set: https://drive.google.com/drive/folders/1scLDdHBtmFaxoQLCF2LXbj5fsK2JhU1M?usp=sharing
 
 ## Credits and licenses
 
-- Kaggle FSL fingerspelling dataset (Porton): https://www.kaggle.com/datasets/japorton/fsl-dataset, license [CHECK LICENSE ON KAGGLE PAGE]
+- Kaggle FSL fingerspelling dataset (Porton): https://www.kaggle.com/datasets/japorton/fsl-dataset, license CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Changes: removed duplicates, regrouped into train/val/test, resized to 160x160.
 - MediaPipe Hand Landmarker (Google), Apache 2.0
 - TensorFlow / LiteRT (Google), Apache 2.0
 - CameraX (Android Jetpack), Apache 2.0
-- ASL dataset (Mendeley Data, https://data.mendeley.com/datasets/jdyksv2jhh/1, license [CHECK ON PAGE]): used only in a pooled experiment that did not help. Not in the final model.
+- ASL dataset (Mendeley Data, https://data.mendeley.com/datasets/jdyksv2jhh/1), license CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: hand-cropped with MediaPipe and resized. Used only in a pooled experiment that did not help. Not in the final model.
 
 ## Repo layout
 
@@ -110,7 +106,7 @@ ml/notebooks/        fsl_train_and_export, fsl_phone_finetune, fsl_phone_finetun
 ml/scripts/          dedupe_and_split.py, crop scripts
 models/              fsl_model.tflite, .keras files
 results/             reports, confusion matrices, results json
-docs/                DATASET.md, MODEL.md, CHANGES_FROM_PROPOSAL.md, screenshots
+docs/                DATASET.md, MODEL.md, screenshots
 ```
 
 Notebooks contain absolute Windows paths. Change the path config cell at the top before running them.
